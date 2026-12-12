@@ -52,6 +52,6 @@ Data Analytics — GoIT
 
 ## 📫 Contact
 
-LinkedIn
+- [LinkedIn](https://www.linkedin.com/in/svitlana-tereshchenko-ua/)
 
-GitHub
+
